@@ -1,0 +1,10 @@
+feature,importance_gain
+bm25_score,5923.695591390133
+query_doc_overlap,5572.765888214111
+title_overlap,266.6318016052246
+body_overlap,0.0
+document_length,0.0
+title_length,0.0
+query_length,0.0
+exact_match,0.0
+title_exact_match,0.0

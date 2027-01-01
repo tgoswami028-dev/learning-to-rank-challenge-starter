@@ -1,0 +1,4 @@
+model,judged_query_count,NDCG@10
+BM25,31,0.9919128289232163
+Naive click model,31,0.9809602495437764
+IPS click model,31,0.9788834827967134
